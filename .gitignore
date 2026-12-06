@@ -1,0 +1,37 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local workflow / audit artifacts (never published)
+.bugfix/
+.trash/
+codebase-structure.md
+test-results/
+playwright-output/
+performance.json
+
+# Generated audit screenshots — keep only those referenced by docs
+artifacts/*
+!artifacts/cosmic-wire.png
+!artifacts/cosmic-cells.png

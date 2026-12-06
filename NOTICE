@@ -1,0 +1,16 @@
+# NOTICE
+
+Tesseract / R⁴ — 4D NPR
+
+本交付物是在独立 `tesseract4d/` 目录中从零创建的实现，未复制或修改旧项目源码，未使用旧截图或旧调色作为 golden。
+
+运行时包含以下 MIT 许可依赖：
+
+- Three.js — Copyright Three.js authors
+- Holotope.js core / three / physics — Copyright Holotope.js contributors
+
+开发与测试使用 TypeScript、Vite、Vitest、Playwright 及对应类型包；许可证见 `LICENSES.md` 和各 npm 包内许可证文件。
+
+参考项目 `tsherif/tesseract-explorer`、`mhollingshead/ncube`、`ocramz/nd-phisijs`、`beaumayns/box4d` 仅用于数学、架构或交互调研，没有复制其源代码。许可证不明项目不作为代码来源。
+
+未使用 Rapier、React/Vue/Svelte、外部字体、外部贴图或运行时 CDN。
